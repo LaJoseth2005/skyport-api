@@ -3,6 +3,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule } from '@nestjs/config';
 import { AerolineasModule } from './aerolineas/aerolineas.module';
 import { VuelosModule } from './vuelos/vuelos.module';
+import { EquipajesModule } from './equipajes/equipajes.module';
 
 @Module({
   imports: [
@@ -19,6 +20,7 @@ import { VuelosModule } from './vuelos/vuelos.module';
     }),
     AerolineasModule,
     VuelosModule,
+    EquipajesModule,
   ],
 })
 export class AppModule {}

@@ -21,9 +21,9 @@ export class VuelosService {
     if (!aerolinea) throw new NotFoundException('Aerolínea no encontrada');
 
     const vuelo = this.vuelosRepository.create({
-      nombre:      createVuelosDto.nombre,
-      cedula:      createVuelosDto.cedula,
-      dias_atraso: createVuelosDto.dias_atraso ?? 0,
+      destino:      createVuelosDto.destino,
+      duracion_minuto: createVuelosDto.duracion_minuto ?? 0,
+      precio:      createVuelosDto.precio ?? 0,
       activo:      createVuelosDto.activo ?? true,
       aerolineas: aerolinea,
     });

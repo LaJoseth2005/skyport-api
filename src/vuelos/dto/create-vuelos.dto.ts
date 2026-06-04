@@ -1,18 +1,20 @@
-import { IsString, IsUUID, IsInt, IsBoolean, IsOptional, Min } from 'class-validator';
+import { IsString, IsInt, IsBoolean, IsOptional, Min } from 'class-validator';
 import { FindOperator } from 'typeorm';
 
 export class CreateVuelosDto {
  
   @IsString()
-  nombre?: string;
-
-  @IsString()
-  cedula?: string;
+  destino?: string;
 
   @IsOptional()
   @IsInt()
   @Min(0)
-  dias_atraso?: number;
+  precio?: number;
+
+  @IsOptional()
+  @IsInt()
+  @Min(0)
+  duracion_minuto?: number;
 
   @IsOptional()
   @IsBoolean()

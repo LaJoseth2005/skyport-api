@@ -10,13 +10,13 @@ export class Vuelos {
   aerolineas?: Aerolineas;
 
   @Column()
-  nombre?: string;
-
-  @Column({ unique: true })
-  cedula?: string;
+  destino?: string;
 
   @Column({ default: 0 })
-  dias_atraso?: number;
+  duracion_minuto?: number;
+
+  @Column({ default: 0 })
+  precio?: number;
 
   @Column({ default: true })
   activo?: boolean;

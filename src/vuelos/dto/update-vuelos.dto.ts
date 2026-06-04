@@ -7,16 +7,17 @@ export class UpdateVuelosDto {
 
   @IsOptional()
   @IsString()
-  nombre?: string;
-
-  @IsOptional()
-  @IsString()
-  cedula?: string;
+  destino?: string;
 
   @IsOptional()
   @IsInt()
   @Min(0)
-  dias_atraso?: number;
+  precio?: number;
+
+  @IsOptional()
+  @IsInt()
+  @Min(0)
+  duracion_minuto?: number;
 
   @IsOptional()
   @IsBoolean()
